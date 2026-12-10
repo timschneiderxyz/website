@@ -1,0 +1,17 @@
+[tasks.dev]
+description = "Start dev server"
+run = """
+if [ ! -f pnpm-lock.yaml ] || [ ! -d node_modules ]; then
+  pnpm install
+fi
+pnpm dev
+"""
+
+[tasks.clean]
+description = "Delete dependencies, caches and build output"
+run = """
+rm -rf node_modules/
+rm -rf .astro/
+rm -rf .cloudflare/
+rm -rf dist/
+"""

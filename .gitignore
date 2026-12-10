@@ -11,8 +11,8 @@ node_modules/
 # Astro
 .astro/
 
-# Wrangler
-.wrangler/
+# Cloudflare
+.cloudflare/
 
 # Build
 dist/
